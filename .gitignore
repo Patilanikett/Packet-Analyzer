@@ -1,0 +1,21 @@
+# Build files
+*.exe
+*.obj
+*.o
+build/
+cmake-build-*/
+
+# IDE
+.vscode/
+.vs/
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
